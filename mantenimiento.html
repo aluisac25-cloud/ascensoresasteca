@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantenimiento</title>
+  <meta name="description"
+    content="Fabricamos, instalamos y mantenemos ascensores a medida en Lima, Cusco y todo el Perú. Seguridad, calidad y soporte integral. Solicita tu asesoría gratuita.">
+  <link rel="canonical" href="https://www.ascensoresasteca.pe/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ascensores Asteca">
+  <meta property="og:title" content="Ascensores en Perú | Instalación y Mantenimiento | Asteca">
+  <meta property="og:description"
+    content="Soluciones de elevación a medida: instalación, modernización y mantenimiento de ascensores.">
+  <meta property="og:url" content="https://www.ascensoresasteca.pe/">
+  <meta property="og:image" content="https://www.ascensoresasteca.pe/img/og-home.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ascensores en Perú | Asteca">
+  <meta name="twitter:description" content="Instalación, modernización y mantenimiento de ascensores en Perú.">
+  <meta name="twitter:image" content="https://www.ascensoresasteca.pe/img/og-home.jpg">
+
+  <meta name="theme-color" content="#279bdf">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.ascensoresasteca.pe/#org",
+      "name": "Ascensores Asteca",
+      "url": "https://www.ascensoresasteca.pe/",
+      "logo": "https://www.ascensoresasteca.pe/img/logoenca.png",
+      "sameAs": [
+        "https://www.facebook.com/astecaascensores",
+        "https://www.instagram.com/ascensoresasteca",
+        "https://pe.linkedin.com/company/ascensoresasteca",
+        "https://www.youtube.com/channel/UC3XKClaFxjz9w_Re7j-h25Q"
+      ],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "contactType": "Ventas",
+        "telephone": "+51-969-345-718",
+        "email": "ventas@ascensoresasteca.pe",
+        "areaServed": "PE",
+        "availableLanguage": ["es"]
+      }]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.ascensoresasteca.pe/#lima",
+      "name": "Ascensores Asteca - Lima",
+      "image": "https://www.ascensoresasteca.pe/og-home.jpg",
+      "url": "https://www.ascensoresasteca.pe/",
+      "priceRange": "$$",
+      "telephone": "+51-969-345-718",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle San Fernando Nro. 225, Urb. Santa Luisa",
+        "addressLocality": "Los Olivos",
+        "addressRegion": "Lima",
+        "postalCode": "",
+        "addressCountry": "PE"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": "", "longitude": "" },
+      "areaServed": "PE",
+      "openingHoursSpecification": [{
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.ascensoresasteca.pe/#cusco",
+      "name": "Ascensores Asteca - Cusco",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "AV. Camino real B2i-B Urb. Quispicanchi",
+        "addressLocality": "Cusco",
+        "addressRegion": "Cusco",
+        "addressCountry": "PE"
+      },
+      "telephone": "+51-946-532-144",
+      "areaServed": "PE"
+    }
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="ascensores.css" />
+  <style>
+    
+  </style>
+</head>
+<button class="wa-fab" id="waFab" aria-label="Asesoría por WhatsApp">
+  <!-- ícono WhatsApp (SVG) -->
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path d="M19.11 17.17c-.28-.14-1.64-.81-1.89-.9-.25-.09-.43-.14-.62.14-.19.28-.71.9-.86 1.08-.16.19-.32.21-.6.07-.28-.14-1.17-.43-2.23-1.38-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.36-.02-.5-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.46-.62-.46l-.53-.01c-.19 0-.5.07-.76.36-.26.28-.99.97-.99 2.36 0 1.39 1.02 2.74 1.16 2.93.14.19 2.01 3.06 4.87 4.29 0 0 1.86.8 2.78 1.01.41.1.79.09 1.09.05.33-.05 1.64-.67 1.88-1.32.23-.64.23-1.19.16-1.31-.07-.12-.25-.19-.53-.33zM16.04 3C8.85 3 3 8.77 3 15.82c0 2.52.77 4.86 2.08 6.8L3 29l6.53-2.14c1.85 1 3.98 1.57 6.23 1.57 7.2 0 13.04-5.77 13.04-12.82C28.8 8.77 23.23 3 16.04 3zm0 22.64c-2.06 0-3.97-.59-5.58-1.6l-.4-.25-3.87 1.27 1.28-3.74-.26-.39a9.92 9.92 0 0 1-1.64-5.44c0-5.53 4.65-10.02 10.37-10.02 5.72 0 10.37 4.49 10.37 10.02 0 5.54-4.65 10.15-10.37 10.15z"/>
+  </svg>
+</button>
+
+<div class="wa-modal" id="waModal" hidden>
+  <div class="wa-backdrop" data-close></div>
+  <div class="wa-dialog" role="dialog" aria-modal="true" aria-labelledby="waTitle">
+    <button class="wa-close" aria-label="Cerrar" title="Cerrar" data-close>&times;</button>
+
+    <h2 id="waTitle" class="titulo-principal-modernito" style="text-align:center;font-size:34px;margin:10px 0 6px;">
+      Asesoría por WhatsApp
+    </h2>
+    <p class="descripcion-modernita" style="text-align:center;margin:0 0 10px;">Cuéntanos en 3 pasos y te respondemos rápido.</p>
+
+    <!-- Progreso -->
+    <ol class="cfg-steps" aria-label="Progreso">
+      <li class="active">1</li><li>2</li><li>3</li>
+    </ol>
+
+    <!-- Paso 1 -->
+    <div class="cfg-step" data-step="1">
+      <h3 class="scroll-fade">¿Dónde va el ascensor?</h3>
+      <div class="cfg-grid">
+        <label class="cfg-opt"><input type="radio" name="uso" value="Residencial"><span>Residencial</span></label>
+        <label class="cfg-opt"><input type="radio" name="uso" value="Comercial"><span>Comercial</span></label>
+        <label class="cfg-opt"><input type="radio" name="uso" value="Institucional"><span>Institucional</span></label>
+      </div>
+      <button class="cfg-next boton2" disabled><span class="inn"></span><span class="btn-text">Siguiente</span></button>
+    </div>
+
+    <!-- Paso 2 -->
+    <div class="cfg-step" data-step="2" hidden>
+      <h3 class="scroll-fade">¿Capacidad aproximada?</h3>
+      <div class="cfg-grid">
+        <label class="cfg-opt"><input type="radio" name="capacidad" value="4 personas"><span>4 personas</span></label>
+        <label class="cfg-opt"><input type="radio" name="capacidad" value="6 personas"><span>6 personas</span></label>
+        <label class="cfg-opt"><input type="radio" name="capacidad" value="8+ personas"><span>8+ personas</span></label>
+      </div>
+      <div class="cfg-actions">
+        <button class="cfg-prev boton2"><span class="inn"></span><span class="btn-text">Atrás</span></button>
+        <button class="cfg-next boton2" disabled><span class="inn"></span><span class="btn-text">Siguiente</span></button>
+      </div>
+    </div>
+
+    <!-- Paso 3 -->
+    <div class="cfg-step" data-step="3" hidden>
+      <h3 class="scroll-fade">¿Qué necesitas?</h3>
+      <div class="cfg-grid">
+        <label class="cfg-opt"><input type="radio" name="servicio" value="Instalación"><span>Instalación</span></label>
+        <label class="cfg-opt"><input type="radio" name="servicio" value="Mantenimiento"><span>Mantenimiento</span></label>
+      </div>
+
+      <!-- Resumen -->
+      <div class="cfg-resumen card" aria-live="polite" style="max-width:720px;margin:10px auto 0;">
+        <h3 style="margin:0 0 6px;">Tu solicitud</h3>
+        <p class="cfg-text" style="margin:0;">Completa las opciones para generar el mensaje.</p>
+      </div>
+
+      <div class="cfg-actions">
+        <button class="cfg-prev boton2"><span class="inn"></span><span class="btn-text">Atrás</span></button>
+        <a class="cfg-wa boton2" target="_blank" rel="noopener">
+          <span class="inn"></span><span class="btn-text">Enviar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin:14px 0 0;font-size:.9rem;color:#697586">
+      ¿Apurado? <a class="cfg-direct" href="#" target="_blank" rel="noopener">Abrir WhatsApp directo</a>
+    </p>
+  </div>
+</div>
+
+<style>
+  /* Botón flotante */
+  .wa-fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;border:none;
+    display:grid;place-items:center;background:#25D366;color:#fff;cursor:pointer;z-index:9999;
+    box-shadow:0 10px 24px rgba(0,0,0,.2);transition:transform .15s ease}
+  .wa-fab:hover{transform:translateY(-2px)}
+  .wa-fab svg{width:28px;height:28px;fill:currentColor}
+
+  /* Modal */
+  .wa-modal{position:fixed;inset:0;z-index:10000}
+  .wa-modal[hidden]{display:none}
+  .wa-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(2px)}
+  .wa-dialog{position:relative;background:#fff;width:min(920px,92vw);max-height:86vh;overflow:auto;
+    margin:7vh auto;border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.35);padding:18px}
+  .wa-close{position:absolute;right:10px;top:6px;border:none;background:transparent;font-size:30px;line-height:1;cursor:pointer}
+
+  /* Wizard */
+  .boton2{ gap:10px; font-family:'Poppins',sans-serif; background: #007bd3;color: #fff;text-align: center;display:block;width: 30%; height: 50%;font-size: 16px; border-radius: 8px; padding: 5px 5px 5px 5px; margin:0 auto 10px}
+  .cfg-steps{counter-reset:step;display:flex;gap:8px;justify-content:center;margin:6px 0 12px;padding:0;list-style:none}
+  .cfg-steps li{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#e8f4ff;color:#279bdf;font-weight:700}
+  .cfg-steps li.active{background:#279bdf;color:#fff}
+  .cfg-step h3{text-align:center;color:#ffffff;margin:8px 0 10px}
+  .cfg-grid{justify-content:center;display:grid;grid-template-columns: repeat(auto-fit, minmax(180px, 230px));gap:10px;max-width:820px;margin:0 auto 10px}
+  .cfg-opt{background:#073e75;display:block;border:1px solid #e1e1e1;border-radius:12px;padding:12px 14px;text-align:center;cursor:pointer;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+  .cfg-opt.selected{outline:2px solid #279bdf;box-shadow:0 0 0 4px rgba(39,155,223,.12)}
+  .cfg-opt input{position:absolute;opacity:0;pointer-events:none}
+  .cfg-actions{display:flex;gap:10px;justify-content:center;margin-top:10px}
+  .cfg-actions .boton{width:210px}
+  .cfg-wa[aria-disabled="true"]{pointer-events:none;opacity:.6}
+
+  @media (max-width:640px){
+    .wa-fab{right:12px;bottom:12px;width:52px;height:52px}
+    .wa-dialog{margin:5vh auto}
+    .cfg-actions .boton{width:100%}
+  }
+</style>
+
+<script>
+(function(){
+  const WHATSAPP_NUM = "51969345718"; // <-- CAMBIA AQUÍ TU NÚMERO (con código de país, sin +)
+  const fab = document.getElementById('waFab');
+  const modal = document.getElementById('waModal');
+  const dialog = modal.querySelector('.wa-dialog');
+  const closeEls = modal.querySelectorAll('[data-close]');
+  const directLink = modal.querySelector('.cfg-direct');
+
+  let lastFocus = null;
+
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    dialog.setAttribute('tabindex','-1');
+    dialog.focus();
+  }
+  function closeModal(){
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+
+  // Abrir/cerrar
+  fab.addEventListener('click', openModal);
+  closeEls.forEach(el=>el.addEventListener('click', closeModal));
+  modal.addEventListener('click', e=>{ if(e.target.dataset.close!==undefined) closeModal(); });
+  document.addEventListener('keydown', e=>{ if(!modal.hidden && e.key==='Escape') closeModal(); });
+
+  // Trap de TAB dentro del modal
+  modal.addEventListener('keydown', e=>{
+    if(e.key!=='Tab') return;
+    const f = dialog.querySelectorAll('a,button,input,select,textarea,[tabindex]:not([tabindex="-1"])');
+    const focusables = Array.from(f).filter(el=>!el.disabled && el.offsetParent!==null);
+    if(!focusables.length) return;
+    const first = focusables[0], last = focusables[focusables.length-1];
+    if(e.shiftKey && document.activeElement===first){ last.focus(); e.preventDefault(); }
+    else if(!e.shiftKey && document.activeElement===last){ first.focus(); e.preventDefault(); }
+  });
+
+  // Wizard
+  const steps = [...modal.querySelectorAll('.cfg-step')];
+  const dots  = [...modal.querySelectorAll('.cfg-steps li')];
+  const state = { uso:null, capacidad:null, servicio:null };
+  let i = 0;
+
+  function updateDots(){ dots.forEach((d,k)=>d.classList.toggle('active',k<=i)); }
+  function showStep(idx){
+    i = Math.max(0, Math.min(idx, steps.length-1));
+    steps.forEach((s,k)=>s.hidden = k!==i);
+    updateDots();
+    enableButtons();
+    updateResumen();
+  }
+  function getVal(name){
+    const el = modal.querySelector(`input[name="${name}"]:checked`);
+    return el ? el.value : null;
+  }
+  function markSelected(name){
+    const inputs = modal.querySelectorAll(`input[name="${name}"]`);
+    inputs.forEach(inp=>{
+      const label = inp.closest('.cfg-opt');
+      if(label) label.classList.toggle('selected', inp.checked);
+    });
+  }
+  function enableButtons(){
+    const step = steps[i];
+    const next = step.querySelector('.cfg-next');
+    const prev = step.querySelector('.cfg-prev');
+    if(prev){ prev.onclick = ()=>showStep(i-1); }
+    if(next){
+      const req = ['uso','capacidad','servicio'][i];
+      next.disabled = !getVal(req);
+      step.addEventListener('change', ()=>{
+        markSelected(req);
+        next.disabled = !getVal(req);
+      });
+      next.onclick = ()=>showStep(i+1);
+    }
+  }
+  function updateResumen(){
+    state.uso = getVal('uso');
+    state.capacidad = getVal('capacidad');
+    state.servicio = getVal('servicio');
+
+    const box = modal.querySelector('.cfg-resumen .cfg-text');
+    const wa  = modal.querySelector('.cfg-wa');
+
+    if(box && wa){
+      if(state.uso && state.capacidad && state.servicio){
+        const msg = `Hola, necesito ${state.servicio.toLowerCase()} de ascensor (${state.uso}, ${state.capacidad}). ¿Podemos coordinar asesoría?`;
+        box.textContent = msg;
+        wa.href = `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(msg)}`;
+        wa.setAttribute('aria-disabled','false');
+      }else{
+        box.textContent = "Completa las opciones para generar el mensaje.";
+        wa.removeAttribute('href');
+        wa.setAttribute('aria-disabled','true');
+      }
+    }
+    // Link directo siempre disponible
+    directLink.href = `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent('Hola, quisiera asesoría para un ascensor.')}`;
+  }
+
+  // Estados visuales al cambiar radios
+  modal.addEventListener('change', e=>{
+    const n = e.target.name;
+    if(['uso','capacidad','servicio'].includes(n)) markSelected(n);
+    updateResumen();
+  });
+
+  // Init
+  showStep(0);
+  updateResumen();
+})();
+</script>
+
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar-container">
+      <a href="inicio.html" class="logo">
+        <img src="img/logoenca.png" alt="Logo Asteca" />
+      </a>
+      <nav>
+        <a href="ascensores.html">ASCENSORES</a>
+        <a href="escale.html">ESCALERAS</a>
+        <a href="mantenimiento.html">MANTENIMIENTO</a>
+        <a href="contacto.html">CONTACTO</a>
+        <a href="nosotros.html">NOSOTROS</a>
+        <a href="blog.html">BLOG</a>
+      </nav>
+      <div class="boton1">
+        <div class="inn1"></div>
+        <button onclick="window.location.href='contacto.html'">COTIZAR</button>
+      </div>
+    </div>
+  </header>
+  <div class="encabezado">
+    <div class="encabezado-content">
+      <div class="encabezado-overlay"></div>
+      <img src="img/manto.jpg" class="imagen-fondo">
+      <div class="encabezado-texto">
+        <h2>Mantenimiento</h2>
+      </div>
+    </div>
+    <div class="franja-botones">
+    </div>
+  </div>
+  <section class="escalera-section">
+    <div class="escalera-content">
+      <div class="texto-escalera">
+        <h2 class="scroll-fade">SERVICIO DE MANTENIMIENTO</h2>
+        <p class="scroll-fade">
+          Porque tomamos muy en serio el cuidado de nuestros equipos, hemos desarrollado una línea especializada en
+          mantenimiento y protección de ascensores. Nuestra vocación de servicio y compromiso profesional se llama
+          ASTECA Safety.
+        </p>
+      </div>
+      <div class="imagen-escalera">
+        <img src="img/Mantenimiento-de-ascensores.jpg" class="scroll-fade">
+      </div>
+    </div>
+  </section>
+  <section class="rombos-grid">
+    <div class="rombos-wrapper">
+      <div class="rombo-fila fila1">
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/mapa.png" alt="Icono 1">
+            <p class="scroll-fade">Atención a nivel nacional.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/atencion.png" alt="Icono 5">
+            <p class="scroll-fade">Emergencias 24/7.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/normas.png" alt="Icono 8">
+            <p class="scroll-fade">Normas de seguridad.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rombo-fila fila2">
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/garantia.png" alt="Icono 2">
+            <p class="scroll-fade">Garantía y responsabilidad.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/gratuito.png" alt="Icono 3">
+            <p class="scroll-fade">Servicio gratuito según contrato.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/formalidad.png" alt="Icono 7">
+            <p class="scroll-fade">Formalidad contractual.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/polizas.png" alt="Icono 10">
+            <p class="scroll-fade">Pólizas activas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="rombo-fila fila3">
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/plata.png" alt="Icono 4">
+            <p class="scroll-fade">Tarifas competitivas.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/personal.png" alt="Icono 6">
+            <p class="scroll-fade">Personal técnico calificado.</p>
+          </div>
+        </div>
+        <div class="rombo">
+          <div class="rombo-content">
+            <img src="img/stock.png" alt="Icono 9">
+            <p class="scroll-fade">Repuestos permanentes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-left">
+        <p>ELEVAMOS ESPACIOS<br><span>EN CONSTANTE CAMBIO</span></p>
+      </div>
+      <div class="stat">
+        <p class="stat-number" data-target="16" data-prefix="+">0</p>
+        <p class="stat-label">años de experiencia</p>
+      </div>
+      <div class="stat">
+        <p class="stat-number" data-target="3500" data-prefix="+">0</p>
+        <p class="stat-label">Ascensores monitoreados</p>
+      </div>
+    </div>
+  </section>
+<section class="info-section">
+  <div class="info-content">
+    <div class="info-texto">
+      <h2 class="scroll-fade">PROTEGE TU INVERSIÓN CON UN PLAN<br>DE MANTENIMIENTO ESPECIALIZADO</h2>
+      <div class="boton">
+        <div class="inn"></div>
+        <button onclick="redirigirWhatsApp()">Contactar mantenimiento</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </div>
+  <script>
+    function redirigirWhatsApp() {
+    const WHATSAPP_DESTINO = "51989075856"; // tu número con código de país
+    const mensajePlano = "¡Hola! Quiero más información sobre el plan de mantenimiento."; 
+    const texto = encodeURIComponent(mensajePlano);
+    const url = `https://wa.me/${WHATSAPP_DESTINO}?text=${texto}`;
+    window.open(url, "_blank");
+  }
+    window.addEventListener('scroll', function () {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    function mostrarDetalle(rombo) {
+      rombo.classList.add('activo');
+    }
+    function cerrarDetalle(event) {
+      event.stopPropagation();
+      const rombo = event.target.closest('.rombo');
+      rombo.classList.remove('activo');
+    }
+    window.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll('.rombo').forEach((el, i) => {
+        setTimeout(() => el.classList.add('visible'), i * 100);
+      });
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+      const statsSection = document.querySelector('.stats-section');
+      const counters = document.querySelectorAll('.stat-number');
+      let hasCounted = false;
+
+      function animateCounters() {
+        if (hasCounted || counters.length === 0) return;
+
+        counters.forEach(counter => {
+          const target = +counter.getAttribute('data-target');
+          const prefix = counter.getAttribute('data-prefix') || '';
+          let count = 0;
+          const increment = target / 80;
+
+          const updateCount = () => {
+            if (count < target) {
+              count += increment;
+              counter.innerText = prefix + Math.ceil(count);
+              setTimeout(updateCount, 25);
+            } else {
+              counter.innerText = prefix + target;
+            }
+          };
+          updateCount();
+        });
+
+        hasCounted = true;
+      }
+
+      function isInViewport(element) {
+        if (!element) return false;
+        const rect = element.getBoundingClientRect();
+        return rect.top <= window.innerHeight && rect.bottom >= 0;
+      }
+
+      window.addEventListener('scroll', () => {
+        if (isInViewport(statsSection)) {
+          animateCounters();
+        }
+      });
+    });
+
+    const scrollElements = document.querySelectorAll('.scroll-fade');
+
+    const scrollObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    scrollElements.forEach(el => scrollObserver.observe(el));
+    const WHATSAPP_DESTINO = "51989075856";
+    const texto = encodeURIComponent(mensajePlano);
+    const url = `https://wa.me/${WHATSAPP_DESTINO}?`;
+    window.open(url, '_blank');
+  </script>
+</body>
+<footer class="footer">
+  <div class="row">
+    <div class="col">
+      <img src="img/logo inicio.png" class="logofooter">
+      <p>Asteca Ascensores.</p>
+    </div>
+    <div class="col">
+      <h3>Oficina <div class="underline"><span></span></div>
+      </h3>
+      <p>Calle San Fernando Nro. 225 Urb. Santa Luisa</p>
+      <p>Los Olivos – Lima</p>
+      <p class="email-id">ventas@ascensoresasteca.pe</p>
+      <h4>+51 969 345 718</h4>
+    </div>
+    <div class="col">
+      <h3>Links<div class="underline"><span></span></div>
+      </h3>
+      <ul>
+        <li><a href="ascensores.html">ASCENSORES</a></li>
+        <li><a href="escale.html">ESCALERAS</a></li>
+        <li><a href="mantenimiento.html">MANTENIMIENTO</a></li>
+        <li><a href="contacto.html">CONTACTO</a></li>
+        <li><a href="nosotros.html">NOSOTROS</a></li>
+        <li><a href="blog.html">BLOG</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3>Síguenos<div class="underline"><span></span></div>
+      </h3>
+      <p>En nuestras redes sociales</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <a href="libroreclamacion.html" class="libro-link">
+        <img src="img/libro-de-reclamaciones.jpg" alt="Libro de Reclamaciones"
+          style="max-width: 130px; margin-top: 10px;">
+      </a>
+    </div>
+  </div>
+  <hr>
+  <p class="copyright">&copy; 2025 Asteca Ascensores Compañía. Todos los derechos reservados.</p>
+</footer>
+
+</html>
